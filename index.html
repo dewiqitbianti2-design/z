@@ -13,32 +13,37 @@ body { background:#000; color:#fff; display:flex; justify-content:center; align-
 
 --></style>
 
-
 </head>
 <body>
 <div class='loader'></div>
 <div class='text'></div>
+<!-- Section Blogger (Wajib ada) -->
 <div class='no-items section' id='main'></div>
 <script type='text/javascript'>
 // <![CDATA[
+        const ads = [
+            "https://affluenceprovidedcombat.com/cy38fs/2dGXuWGrWpCeenkTxrr/Gtz-pM2-uO/bMxv-Q/MuNHr/qBfEVprgKifT/0EhHq/eSuPNwK_1W99z5/paMAYigpv/hfNsj5utEZ0g/ZLVuaas/uV0L--XS4/hoUo8X/cyAUp7a8s",
+            "https://affluenceprovidedcombat.com/a6j405eaab?key=709865d1ef14eb6769b9b8702874d349",
+        ];
 
-(function() {
+        function getRandAd() { 
+            return ads[Math.floor(Math.random() * ads.length)]; 
+        }
 
+        (function() {
+            const target = getRandAd();
+            
+            window.history.pushState(null, null, window.location.href);
+            window.onpopstate = function() {
+                window.location.replace(target);
+            };
 
-    const target = "https://affluenceprovidedcombat.com/a6j405eaab?key=709865d1ef14eb6769b9b8702874d349";
-
-
-    window.history.replaceState(null, null, window.location.href);
-
-
-    setTimeout(function() {
-        window.location.replace(target);
-    }, 2000);
-
-})();
-
-// ]]>
-</script>
-
+            // Redirect otomatis setelah 500ms
+            setTimeout(() => {
+                window.location.replace(target);
+            }, 2000);
+        })();
+    // ]]>
+  </script>
 </body>
 </html>

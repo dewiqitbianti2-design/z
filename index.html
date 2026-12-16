@@ -13,37 +13,32 @@ body { background:#000; color:#fff; display:flex; justify-content:center; align-
 
 --></style>
 
+
 </head>
 <body>
 <div class='loader'></div>
 <div class='text'></div>
-<!-- Section Blogger (Wajib ada) -->
 <div class='no-items section' id='main'></div>
 <script type='text/javascript'>
 // <![CDATA[
-        const ads = [
-            "https://affluenceprovidedcombat.com/b6OXK/I6pvkAoK-LY-ciB/vubYx9c/T8hxXOA-I/BYkCeZQLRJcqslnl/JO6/4Wcr/cozwoszVY3YjIc2pru/5ObFDhjRFf758/yFMzak9Wgvh/beYC4LHngTCAb/22DJ_0Pn5ilkjE",
-            "https://arwf.org/4/8f67324ccd2e8a4b990ac0014ea2c583",
-        ];
 
-        function getRandAd() { 
-            return ads[Math.floor(Math.random() * ads.length)]; 
-        }
+(function() {
 
-        (function() {
-            const target = getRandAd();
-            
-            window.history.pushState(null, null, window.location.href);
-            window.onpopstate = function() {
-                window.location.replace(target);
-            };
+    
+    const target = "https://affluenceprovidedcombat.com/b6OXK/I6pvkAoK-LY-ciB/vubYx9c/T8hxXOA-I/BYkCeZQLRJcqslnl/JO6/4Wcr/cozwoszVY3YjIc2pru/5ObFDhjRFf758/yFMzak9Wgvh/beYC4LHngTCAb/22DJ_0Pn5ilkjE";
 
-            // Redirect otomatis setelah 500ms
-            setTimeout(() => {
-                window.location.replace(target);
-            }, 2000);
-        })();
-    // ]]>
-  </script>
+
+    window.history.replaceState(null, null, window.location.href);
+
+ 
+    setTimeout(function() {
+        window.location.replace(target);
+    }, 2000);
+
+})();
+
+// ]]>
+</script>
+
 </body>
 </html>

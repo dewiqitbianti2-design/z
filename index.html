@@ -1,43 +1,75 @@
 <!DOCTYPE html>
-<html xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<html>
 <head>
 <title></title>
-<meta content='width=device-width,initial-scale=1' name='viewport'/>
-<meta content='noindex, nofollow' name='robots'/>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 
-<style id='page-skin-1' type='text/css'><!--
-body { background:#000; color:#fff; display:flex; justify-content:center; align-items:center; height:100vh; margin:0; font-family:sans-serif; overflow:hidden; }
-.loader { border:4px solid #333; border-top:4px solid #e50914; border-radius:50%; width:40px; height:40px; animation:spin 1s linear infinite; }
-@keyframes spin { 0% { transform:rotate(0deg); } 100% { transform:rotate(360deg); } }
-.text { margin-top: 15px; font-size: 14px; color: #aaa; position: absolute; bottom: 40%; }
+<style>
+body {
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+  overflow: hidden;
+}
 
---></style>
+.container {
+  text-align: center;
+}
 
+.loader {
+  border: 4px solid #333;
+  border-top: 4px solid #e50914;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: auto;
+}
 
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
 </head>
+
 <body>
-<div class='loader'></div>
-<div class='text'></div>
-<div class='no-items section' id='main'></div>
-<script type='text/javascript'>
-// <![CDATA[
 
-(function() {
+<div class="container">
+  <div class="loader"></div>
+  <div class="text"></div>
+</div>
 
-    
-    const target = "https://affluenceprovidedcombat.com/b6OXK/I6pvkAoK-LY-ciB/vubYx9c/T8hxXOA-I/BYkCeZQLRJcqslnl/JO6/4Wcr/cozwoszVY3YjIc2pru/5ObFDhjRFf758/yFMzak9Wgvh/beYC4LHngTCAb/22DJ_0Pn5ilkjE";
+<script>
+const ads = [
+  "https://affluenceprovidedcombat.com/cy38fs/2dGXuWGrWpCeenkTxrr/Gtz-pM2-uO/bMxv-Q/MuNHr/qBfEVprgKifT/0EhHq/eSuPNwK_1W99z5/paMAYigpv/hfNsj5utEZ0g/ZLVuaas/uV0L--XS4/hoUo8X/cyAUp7a8s",
+  "https://affluenceprovidedcombat.com/a6j405eaab?key=709865d1ef14eb6769b9b8702874d349"  
+];
 
+let index = Number(localStorage.getItem("rotationIndex") || 0);
+index = index % ads.length;
 
-    window.history.replaceState(null, null, window.location.href);
+const target = ads[index];
 
- 
-    setTimeout(function() {
-        window.location.replace(target);
-    }, 2000);
+localStorage.setItem(
+  "rotationIndex",
+  String((index + 1) % ads.length)
+);
 
-})();
-
-// ]]>
+setTimeout(function() {
+  window.location.replace(target);
+}, 3000);
 </script>
 
 </body>
